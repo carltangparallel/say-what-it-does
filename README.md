@@ -21,18 +21,33 @@ The rules are in [skills/say-what-it-does/rules.md](skills/say-what-it-does/rule
 
 ## Install
 
-The skill is the folder `skills/say-what-it-does/` (`SKILL.md` plus `rules.md`).
+Any agent that the [`skills` CLI](https://github.com/vercel-labs/skills) supports:
 
-Claude Code, for all projects:
+```sh
+npx skills add carltangparallel/say-what-it-does --skill say-what-it-does
+```
+
+Claude Code plugin, inside a Claude Code session:
+
+```
+/plugin marketplace add carltangparallel/say-what-it-does
+/plugin install say-what-it-does@say-what-it-does
+```
+
+On Claude Code 2.1.275 or later, one command does both steps:
+
+```
+/plugin install say-what-it-does --marketplace carltangparallel/say-what-it-does
+```
+
+Manual copy. The skill is the folder `skills/say-what-it-does/` (`SKILL.md` plus `rules.md`). For Claude Code, for all projects:
 
 ```sh
 git clone https://github.com/carltangparallel/say-what-it-does.git
 cp -r say-what-it-does/skills/say-what-it-does ~/.claude/skills/
 ```
 
-Claude Code, for one project: copy the folder to `<project>/.claude/skills/` instead.
-
-Other agents that read `SKILL.md` files: copy the same folder into that agent's skills directory.
+For one project, copy the folder to `<project>/.claude/skills/` instead. For other agents that read `SKILL.md` files, copy the same folder into that agent's skills directory.
 
 ## Use
 

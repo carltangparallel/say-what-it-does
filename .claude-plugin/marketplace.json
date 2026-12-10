@@ -1,0 +1,15 @@
+{
+  "name": "say-what-it-does",
+  "description": "The say-what-it-does Agent Skill: check or rewrite UI text, alerts, e-mails and reports so they say what the code does.",
+  "owner": {
+    "name": "Carl Tang",
+    "url": "https://github.com/carltangparallel"
+  },
+  "plugins": [
+    {
+      "name": "say-what-it-does",
+      "source": "./",
+      "description": "Check or rewrite text that people read so it is accurate, unambiguous, consistent and short."
+    }
+  ]
+}

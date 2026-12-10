@@ -1,0 +1,13 @@
+{
+  "name": "say-what-it-does",
+  "description": "Check or rewrite text that people read (UI labels, alerts, e-mails, error messages, reports) so it is accurate, unambiguous, consistent and short.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Carl Tang",
+    "url": "https://github.com/carltangparallel"
+  },
+  "homepage": "https://github.com/carltangparallel/say-what-it-does",
+  "repository": "https://github.com/carltangparallel/say-what-it-does",
+  "license": "MIT",
+  "keywords": ["writing", "ux-copy", "microcopy", "error-messages", "wording"]
+}
