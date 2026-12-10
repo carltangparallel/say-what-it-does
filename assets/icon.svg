@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- say-what-it-does icon: speech bubble with a checkmark. Two colors. -->
+  <rect width="1024" height="1024" fill="#0F5C4C"/>
+  <path fill="#FFFFFF" d="M268 232 H756 A84 84 0 0 1 840 316 V636 A84 84 0 0 1 756 720 H468 L332 828 L356 720 H268 A84 84 0 0 1 184 636 V316 A84 84 0 0 1 268 232 Z"/>
+  <path fill="#0F5C4C" d="M347 507 L470 631 L685 415 L635 365 L470 529 L397 457 Z"/>
+</svg>

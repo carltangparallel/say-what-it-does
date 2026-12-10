@@ -9,5 +9,12 @@
   "homepage": "https://github.com/carltangparallel/say-what-it-does",
   "repository": "https://github.com/carltangparallel/say-what-it-does",
   "license": "MIT",
-  "keywords": ["writing", "ux-copy", "microcopy", "error-messages", "wording"]
+  "keywords": [
+    "writing",
+    "ux-copy",
+    "microcopy",
+    "error-messages",
+    "wording"
+  ],
+  "icon": "./assets/icon.png"
 }
